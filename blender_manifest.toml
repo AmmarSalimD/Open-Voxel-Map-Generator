@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "open_voxel_map_generator"
-version = "2.0.4"
+version = "2.0.5"
 name = "Open Voxel Map Generator"
 tagline = "Six-step real-map generation with source-accurate defaults and architectural presentation"
 maintainer = "Ammar Salim"

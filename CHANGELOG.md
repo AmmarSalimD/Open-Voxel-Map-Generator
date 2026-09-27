@@ -340,3 +340,10 @@
 
 - Added Blender extension packaging, OSM ingestion, sparse voxels, chunking,
   greedy meshing, organized scene output, metadata, and deletion.
+## 2.0.5 — Dependency hotfix
+
+- Added an offline fallback loader for bundled Python wheels.
+- Fixed `ModuleNotFoundError: No module named 'shapely'` on portable Blender
+  installations whose extension-wheel environment was not activated.
+- The fallback uses the wheels already shipped with OVMG and does not invoke
+  pip, require administrator rights, or modify Blender's Python installation.
